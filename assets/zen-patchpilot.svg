@@ -1,1 +1,197 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="150" viewBox="0 0 480 150" role="img" aria-label="Conceptual illustration of branching source code and evidence checks"><rect width="480" height="150" rx="6" fill="#eeeae0"/><text x="25" y="29" font-family="monospace" font-size="11" letter-spacing="2" fill="#50564f">02 / OPEN-SOURCE TOOLING</text><g fill="none" stroke="#777f72" stroke-width="1.5"><path d="M44 52V110M44 72Q44 85 66 85H106V110M44 95Q44 58 78 58H133"/><circle cx="44" cy="52" r="4" fill="#eeeae0"/><circle cx="44" cy="110" r="4" fill="#eeeae0"/><circle cx="106" cy="110" r="4" fill="#eeeae0"/><circle cx="133" cy="58" r="4" fill="#b64536" stroke="#b64536"/><rect x="160" y="46" width="148" height="75" rx="4"/><path d="M173 65H280M173 78H264M173 91H290M173 104H245" stroke-opacity=".5"/><path d="M323 84H349"/><circle cx="390" cy="83" r="30"/><path d="M375 83L386 94 405 72" stroke="#b64536" stroke-width="2.5"/></g><text x="25" y="134" font-family="monospace" font-size="10" fill="#766c60">ISSUE → SOURCE → EVIDENCE</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="264" viewBox="0 0 1200 264" role="img" aria-labelledby="title desc">
+<title id="title">PatchPilot</title>
+<desc id="desc">An ink plum branch meets a Git history. A vermilion line connects the commits to a citation check.</desc>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+
+  @keyframes trace { to { stroke-dashoffset:-398 } }
+  @keyframes petal {
+    0% { transform:translate(0,0) rotate(-30deg); opacity:0 }
+    19%, 75% {opacity:.9}
+    55% { transform:translate(-23px,45px) rotate(65deg) }
+    100% { transform:translate(-76px,119px) rotate(148deg); opacity:0 }
+  }
+  .trace { animation: trace 9s linear infinite }
+  .fall { animation: petal 12s ease-in-out infinite }
+  .late { animation-delay:-6s }
+
+}
+@media (max-width: 580px) {
+  .stack { display:none }
+  .category { font-size:30px;letter-spacing:1px }
+  .project { transform:translateY(31px) }
+  .label { font-size:62px }
+}
+</style>
+<defs>
+<linearGradient id="paper" x2="0" y2="1"><stop offset="0%" stop-color="#f8f5ec"/><stop offset="50%" stop-color="#f4f0e4"/><stop offset="100%" stop-color="#efe9d9"/></linearGradient>
+<filter id="grain" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
+  <feTurbulence type="fractalNoise" baseFrequency=".48" numOctaves="3" seed="12" stitchTiles="stitch"/>
+  <feColorMatrix type="saturate" values="0"/>
+</filter>
+<filter id="brush" color-interpolation-filters="sRGB" x="-10%" y="-15%" width="120%" height="130%">
+  <feTurbulence type="fractalNoise" baseFrequency=".16 .22" numOctaves="3" seed="15" result="fibers"/>
+  <feDisplacementMap in="SourceGraphic" in2="fibers" scale="6" xChannelSelector="R" yChannelSelector="G"/>
+</filter>
+<g id="flower">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M0 1Q-12 -9 -3 -15L0 -12 3 -15Q11 -10 0 1Z"/>
+<path fill="none" d="M0 -1L-1 -6M0 -1L2 -5" stroke="#fbf8ee" stroke-width="0.7" opacity="0.9"/>
+</g>
+<g transform="translate(0 0) rotate(72) scale(1)">
+<path d="M0 1Q-12 -9 -3 -15L0 -12 3 -15Q11 -10 0 1Z"/>
+<path fill="none" d="M0 -1L-1 -6M0 -1L2 -5" stroke="#fbf8ee" stroke-width="0.7" opacity="0.9"/>
+</g>
+<g transform="translate(0 0) rotate(144) scale(1)">
+<path d="M0 1Q-12 -9 -3 -15L0 -12 3 -15Q11 -10 0 1Z"/>
+<path fill="none" d="M0 -1L-1 -6M0 -1L2 -5" stroke="#fbf8ee" stroke-width="0.7" opacity="0.9"/>
+</g>
+<g transform="translate(0 0) rotate(216) scale(1)">
+<path d="M0 1Q-12 -9 -3 -15L0 -12 3 -15Q11 -10 0 1Z"/>
+<path fill="none" d="M0 -1L-1 -6M0 -1L2 -5" stroke="#fbf8ee" stroke-width="0.7" opacity="0.9"/>
+</g>
+<g transform="translate(0 0) rotate(288) scale(1)">
+<path d="M0 1Q-12 -9 -3 -15L0 -12 3 -15Q11 -10 0 1Z"/>
+<path fill="none" d="M0 -1L-1 -6M0 -1L2 -5" stroke="#fbf8ee" stroke-width="0.7" opacity="0.9"/>
+</g>
+<circle cx="0" cy="0" r="2.3" fill="#fbf8ee"/>
+</g>
+<circle cx="0" cy="0" r="6" fill="#f7f3e8" stroke="#40564c" stroke-width="2.8" id="node"/>
+<linearGradient id="shade" x2="1" y2="0"><stop offset="0%" stop-color="#899d8d"/><stop offset="50%" stop-color="#2b3a34"/><stop offset="100%" stop-color="#1c2924"/></linearGradient>
+</defs>
+<rect width="100%" height="100%" fill="url(#paper)"/>
+
+<!-- Git history meets the plum bough -->
+<path fill="none" d="M582 164H962M691 164C726 164 721 205 754 205H812C864 205 841 164 894 164M770 111C831 111 798 60 856 60H926" stroke="#52695f" stroke-width="2.4" opacity="0.9"/>
+<path fill="none" d="M564 164H628C689 164 666 110 729 110H784C841 110 833 139 888 139H936" stroke="#b43725" stroke-width="3.4" opacity="0.65"/>
+<path fill="none" d="M564 164H628C689 164 666 110 729 110H784C841 110 833 139 888 139H936" stroke="#ad2316" stroke-width="4.5" opacity="1" stroke-dasharray="70 328" class="trace"/>
+<use xlink:href="#node" transform="translate(582 164)"/>
+<use xlink:href="#node" transform="translate(690 164)"/>
+<use xlink:href="#node" transform="translate(757 164)"/>
+<use xlink:href="#node" transform="translate(829 164)"/>
+<use xlink:href="#node" transform="translate(894 164)"/>
+<use xlink:href="#node" transform="translate(756 205)"/>
+<use xlink:href="#node" transform="translate(813 205)"/>
+<use xlink:href="#node" transform="translate(855 60)"/>
+<circle cx="628" cy="164" r="7" fill="#b43725"/>
+<circle cx="730" cy="110" r="7" fill="#b43725"/>
+<circle cx="784" cy="110" r="7" fill="#b43725"/>
+<circle cx="544" cy="164" r="21" fill="#b43725"/>
+<path fill="none" d="M534 164l7 7 13 -15" stroke="#fbf8ee" stroke-width="3.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g filter="url(#brush)">
+<path fill="url(#shade)" d="M1224 247L1173 224 1130 202Q1090 168 1053 166L998 157 960 142Q935 134 871 140Q925 135 951 135Q979 135 1008 147L1051 150Q1086 148 1131 175Q1170 199 1224 200Z"/>
+<path fill="#222f2d" d="M1165 203L1134 174 1120 126 1074 98 1045 64 1019 61 994 37 1022 55 1051 60 1085 91 1138 121 1151 164 1188 196ZM1087 166Q1053 173 1015 196L989 197 978 212 924 221 968 209 982 193 1014 190 1067 159ZM984 147L969 116 940 96 927 71 900 60 869 60 921 56 947 89 973 107 1005 149ZM1128 132L1142 99 1178 71 1207 67 1183 78 1149 110 1140 144Z"/>
+<path fill="#222f2d" d="M1146 206L1106 218 1080 217 1055 237 1078 211 1110 211 1134 196ZM1120 121L1075 118 1038 95 1024 99 1000 98 1038 91 1063 106 1089 111 1116 108ZM985 120L1000 86 1000 105 994 133ZM1152 105L1131 76 1128 53 1133 45 1134 73 1159 94ZM951 101L902 103 884 96 901 99 948 95ZM1015 196L983 173 894 163 977 165 1024 184ZM1050 61L1061 20 1056 66Z"/>
+<path fill="#97a699" d="M1210 221L1154 196 1169 211 1138 188 1111 179 1141 195 1127 182 1144 188 1178 205ZM1012 153L1058 154 1087 161 1060 156ZM1140 147L1132 125 1106 108 1124 124Z"/>
+</g>
+<g transform="translate(1023 102) rotate(-69.4) scale(0.7)">
+<path fill="#222f2d" d="M1 0Q-5 -18 -1 -28Q9 -11 1 0"/>
+</g>
+<g transform="translate(1137 81) rotate(51.8) scale(1)">
+<path fill="#52695f" d="M1 0Q-5 -18 -1 -28Q9 -11 1 0"/>
+</g>
+<g transform="translate(1129 133) rotate(23) scale(0.7)">
+<path fill="#52695f" d="M1 0Q-5 -18 -1 -28Q9 -11 1 0"/>
+</g>
+<g transform="translate(962 213) rotate(-19.6) scale(0.7)">
+<path fill="#222f2d" d="M1 0Q-5 -18 -1 -28Q9 -11 1 0"/>
+</g>
+<g transform="translate(1040 48) rotate(17.3) scale(1)">
+<path fill="#52695f" d="M1 0Q-5 -18 -1 -28Q9 -11 1 0"/>
+</g>
+<g transform="translate(1159 90) rotate(-14.5) scale(0.9)">
+<path fill="#52695f" d="M1 0Q-5 -18 -1 -28Q9 -11 1 0"/>
+</g>
+<g transform="translate(1080 206) rotate(-62.4) scale(0.9)">
+<path fill="#222f2d" d="M1 0Q-5 -18 -1 -28Q9 -11 1 0"/>
+</g>
+<g transform="translate(991 39) rotate(-78.8) scale(0.4)">
+<path fill="#52695f" d="M1 0Q-5 -18 -1 -28Q9 -11 1 0"/>
+</g>
+<g transform="translate(1081 103) rotate(-39) scale(0.9)">
+<path fill="#52695f" d="M1 0Q-5 -18 -1 -28Q9 -11 1 0"/>
+</g>
+<g transform="translate(924 49) rotate(-12.4) scale(0.8)">
+<path fill="#222f2d" d="M1 0Q-5 -18 -1 -28Q9 -11 1 0"/>
+</g>
+<g transform="translate(916 105) rotate(-0.1) scale(1)">
+<path fill="#52695f" d="M1 0Q-5 -18 -1 -28Q9 -11 1 0"/>
+</g>
+<g transform="translate(954 118) rotate(24.4) scale(1)">
+<path fill="#52695f" d="M1 0Q-5 -18 -1 -28Q9 -11 1 0"/>
+</g>
+<g transform="translate(984 172) rotate(-1.4) scale(0.8)">
+<path fill="#222f2d" d="M1 0Q-5 -18 -1 -28Q9 -11 1 0"/>
+</g>
+<g transform="translate(1062 32) rotate(29) scale(0.7)">
+<path fill="#52695f" d="M1 0Q-5 -18 -1 -28Q9 -11 1 0"/>
+</g>
+<g transform="translate(1180 74) rotate(-19.1) scale(0.5)">
+<path fill="#52695f" d="M1 0Q-5 -18 -1 -28Q9 -11 1 0"/>
+</g>
+<g transform="translate(968 89) rotate(-40.9) scale(0.6)">
+<path fill="#222f2d" d="M1 0Q-5 -18 -1 -28Q9 -11 1 0"/>
+</g>
+<g transform="translate(1103 222) rotate(-14.5) scale(0.4)">
+<path fill="#52695f" d="M1 0Q-5 -18 -1 -28Q9 -11 1 0"/>
+</g>
+<use xlink:href="#flower" transform="translate(917 60) rotate(26.7) scale(0.86)" fill="#b43725"/>
+<use xlink:href="#flower" transform="translate(943 86) rotate(26) scale(1.21)" fill="#c4412e"/>
+<use xlink:href="#flower" transform="translate(901 99) rotate(26.6) scale(0.45)" fill="#d5826b"/>
+<use xlink:href="#flower" transform="translate(958 110) rotate(1) scale(0.47)" fill="#be4534"/>
+<use xlink:href="#flower" transform="translate(989 92) rotate(8.9) scale(0.75)" fill="#b43725"/>
+<use xlink:href="#flower" transform="translate(1004 43) rotate(37.9) scale(0.63)" fill="#c4412e"/>
+<use xlink:href="#flower" transform="translate(1047 59) rotate(31.8) scale(1.36)" fill="#d5826b"/>
+<use xlink:href="#flower" transform="translate(1062 33) rotate(19.1) scale(0.52)" fill="#be4534"/>
+<use xlink:href="#flower" transform="translate(1029 66) rotate(20.4) scale(0.53)" fill="#b43725"/>
+<use xlink:href="#flower" transform="translate(1062 106) rotate(62.6) scale(0.88)" fill="#c4412e"/>
+<use xlink:href="#flower" transform="translate(1083 92) rotate(19.2) scale(0.64)" fill="#d5826b"/>
+<use xlink:href="#flower" transform="translate(1134 59) rotate(65.6) scale(0.6)" fill="#be4534"/>
+<use xlink:href="#flower" transform="translate(1142 82) rotate(10.2) scale(0.98)" fill="#b43725"/>
+<use xlink:href="#flower" transform="translate(1167 80) rotate(61.4) scale(0.66)" fill="#c4412e"/>
+<use xlink:href="#flower" transform="translate(1193 69) rotate(4.5) scale(1.06)" fill="#d5826b"/>
+<use xlink:href="#flower" transform="translate(985 180) rotate(18.5) scale(0.71)" fill="#be4534"/>
+<use xlink:href="#flower" transform="translate(997 194) rotate(21.1) scale(1.18)" fill="#b43725"/>
+<use xlink:href="#flower" transform="translate(965 206) rotate(39.9) scale(0.67)" fill="#c4412e"/>
+<use xlink:href="#flower" transform="translate(942 217) rotate(24.9) scale(0.39)" fill="#d5826b"/>
+<use xlink:href="#flower" transform="translate(1081 219) rotate(52.4) scale(0.95)" fill="#be4534"/>
+<use xlink:href="#flower" transform="translate(1050 239) rotate(20.9) scale(0.6)" fill="#b43725"/>
+<use xlink:href="#flower" transform="translate(1192 187) rotate(1.3) scale(0.69)" fill="#c4412e"/>
+<g transform="translate(862 79) rotate(0) scale(1)">
+<path fill="#cd5946" d="M0 0Q-9 -8 -3 -13L0 -11 2 -14Q10 -8 0 0Z" class="fall"/>
+</g>
+<g transform="translate(918 156) rotate(0) scale(0.82)">
+<path fill="#b43725" d="M0 0Q-9 -8 -3 -13L0 -11 2 -14Q10 -8 0 0Z" class="fall late"/>
+</g>
+<g transform="translate(1056 155) rotate(18) scale(0.87)">
+<path fill="#cd5946" d="M0 0Q-9 -8 -3 -13L0 -11 2 -14Q10 -8 0 0Z"/>
+</g>
+<g transform="translate(1104 39) rotate(42) scale(0.94)">
+<path fill="#b43725" d="M0 0Q-9 -8 -3 -13L0 -11 2 -14Q10 -8 0 0Z"/>
+</g>
+<g transform="translate(750 49) rotate(59.7) scale(0.6)">
+<path fill="#cd5946" d="M0 0Q-9 -8 -3 -13L0 -11 2 -14Q10 -8 0 0Z"/>
+</g>
+<g transform="translate(818 185) rotate(0.6) scale(0.81)">
+<path fill="#b43725" d="M0 0Q-9 -8 -3 -13L0 -11 2 -14Q10 -8 0 0Z"/>
+</g>
+<g transform="translate(877 210) rotate(32.3) scale(0.63)">
+<path fill="#cd5946" d="M0 0Q-9 -8 -3 -13L0 -11 2 -14Q10 -8 0 0Z"/>
+</g>
+<g transform="translate(1050 188) rotate(100.1) scale(0.7)">
+<path fill="#b43725" d="M0 0Q-9 -8 -3 -13L0 -11 2 -14Q10 -8 0 0Z"/>
+</g>
+<g transform="translate(1147 228) rotate(151.2) scale(0.65)">
+<path fill="#cd5946" d="M0 0Q-9 -8 -3 -13L0 -11 2 -14Q10 -8 0 0Z"/>
+</g>
+<!-- Project title -->
+<g class="project">
+<text x="62" y="68" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="23" fill="#b43725" >02</text>
+<path fill="none" d="M105 61H154" stroke="#b43725" stroke-width="1.7" opacity="1"/>
+<text x="173" y="67" class="category" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="18" fill="#222f2d" letter-spacing="3">OPEN SOURCE</text>
+<text x="59" y="148" class="label" font-family="'Times New Roman', 'Liberation Serif', Georgia, serif" font-size="56" fill="#222f2d" letter-spacing="-1.9" textLength="221" lengthAdjust="spacingAndGlyphs">PatchPilot</text>
+<path fill="none" d="M299 137l21 -21m-20 0h20v20" stroke="#b43725" stroke-width="2.7" opacity="1"/>
+<text x="62" y="207" class="stack" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="19" fill="#41584f" >Python   /   Gemma   /   FastAPI   /   React</text>
+</g>
+<rect width="100%" height="100%" opacity="0.16" filter="url(#grain)" style="mix-blend-mode:multiply"/>
+</svg>

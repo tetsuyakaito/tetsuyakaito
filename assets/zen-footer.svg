@@ -1,1 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="80" viewBox="0 0 1000 80" role="img" aria-label="Stay curious. Learn with intention."><rect x="1" y="1" width="998" height="78" rx="8" fill="#f3efe5" stroke="#c5bfb3"/><g fill="none" stroke="#444a45"><path d="M36 56Q73 26 112 56T190 56T268 56" stroke-opacity=".65" stroke-width="1.4"/><path d="M36 62Q73 32 112 62T190 62T268 62" stroke-opacity=".28"/></g><circle cx="150" cy="30" r="15" fill="#b64536"/><text x="500" y="36" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#303634">Stay curious. Learn with intention.</text><text x="500" y="57" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" letter-spacing="2" fill="#766c60">A WORK IN PROGRESS</text><path d="M752 56Q790 26 828 56T904 56T966 56" fill="none" stroke="#444a45" stroke-opacity=".45"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="164" viewBox="0 0 1200 164" role="img" aria-labelledby="title desc">
+<title id="title">Stay curious. Learn with intention.</title>
+<desc id="desc">A small boat on a lake at dusk. A work in progress.</desc>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+
+  @keyframes sail { to { transform: translate(25px,-1px) } }
+  @keyframes swell { to { transform: translate(-14px,3px) } }
+  .boat { animation: sail 22s ease-in-out -5s infinite alternate }
+  .waves { animation: swell 8s ease-in-out -3s infinite alternate }
+
+}
+@media (max-width: 580px) {
+  .edition {display:none}
+  .motto {transform:translateY(17px);font-size:44px}
+}
+</style>
+<defs>
+<linearGradient id="paper" x2="0" y2="1"><stop offset="0%" stop-color="#f8f5ec"/><stop offset="50%" stop-color="#f4f0e4"/><stop offset="100%" stop-color="#efe9d9"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop offset="0%" stop-color="#bf3724"/><stop offset="50%" stop-color="#d6492f"/><stop offset="100%" stop-color="#d85f43"/></linearGradient>
+<filter id="grain" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
+  <feTurbulence type="fractalNoise" baseFrequency=".48" numOctaves="3" seed="12" stitchTiles="stitch"/>
+  <feColorMatrix type="saturate" values="0"/>
+</filter>
+
+<path d="M0 0Q8 -3 14 5Q19 -1 31 1Q20 1 14 9Q8 2 0 0" id="gull"/>
+<linearGradient id="water" x2="0" y2="1"><stop offset="0%" stop-color="#6c8074"/><stop offset="50%" stop-color="#b1bcac"/><stop offset="100%" stop-color="#f2eee2"/></linearGradient>
+<linearGradient id="wash" x2="1" y2="0"><stop offset="0%" stop-color="#f4f0e3" stop-opacity="0"/><stop offset="100%" stop-color="#f4f0e3"/></linearGradient>
+</defs>
+<rect width="100%" height="100%" fill="url(#paper)"/>
+<circle cx="161" cy="71" r="40" fill="url(#sun)"/>
+<path fill="url(#water)" d="M-1 33 4.4 36.8 9.9 38.4 13.9 37.1 17.7 36.3 24.2 41.8 29.1 46 33.4 46.6 37 50 38.8 48.6 40.5 47.3 42.1 46.9 43.2 46.3 45.9 47.1 48.3 47.5 50.2 47.8 52 47 55.5 48.5 60.7 50.9 65.2 53.7 70.2 58.3 75.1 60.1 81.9 62.7 88.2 67.6 95 75 97.2 77.8 100.1 79.3 102.7 79 106.4 80.5 109.3 81.2 112.6 80.9 116 79.5 120 81 121 81.3 122.2 81.5 123.6 82.9 124.6 84.3 125.9 86.1 127.8 87.3 129.4 88.5 131 91 134.5 90 138.3 91 142.9 90.1 146.2 90.8 148.9 90.1 152.7 90.1 155.1 88.7 158 87 161.8 85.8 164.8 87.2 167.6 89.6 170.1 90.2 172.9 92.3 175.6 91.7 179.4 91.2 182 93 185.4 92.9 189.2 89.7 192.2 87.2 196 85.2 198.6 86.3 200.8 86.2 203.4 85.1 206 86 207.3 85.4 208.5 85.7 210 84.9 211.2 85.4 213.1 85.3 214.5 85.7 216.5 86.7 219 89 222.3 89.4 226.4 87.3 228.9 87.4 231.4 86 234.4 85.2 236.5 84.2 238 84.4 240 82 243.9 81.7 249.3 82.1 256.4 85.7 261.4 86.1 267.2 89.3 271.5 94.3 274.8 96.1 279 98 283.3 96.9 287.7 99.1 291.1 97.4 295.9 96.2 299.5 94.3 302.2 95.2 305.1 94.9 308 94 316.4 98.5 323.4 100.8 332.5 102.5 341.4 104.3 351.9 104.9 364.9 109.9 374 116.9 383 120V140H-2Z"/>
+<path fill="#222f2d" d="M-1 68 8.9 70.4 16.9 73.9 22 72.6 29.6 73.5 36.6 77.3 45.7 79.5 53.5 82.1 59 83 62.8 84.7 66.3 83.4 70.3 85.1 74.1 86.7 77.9 86.5 81.9 88.7 86 91.7 89 95 94.1 96.8 98.1 95.7 101.9 95.6 104.8 93.8 108.3 95.5 113 99.4 118.3 98.7 124 101 127.7 103.6 130.4 105.1 133.8 106.5 136.7 108 139.8 108 143.4 110.3 147.2 109.8 152 111 154.5 109.4 157.8 109.5 162 110.9 165.4 111 167.1 112.1 169.4 112.4 172.3 112.4 175 111 176.2 113 177.2 114.2 178.8 115.9 180 116.4 181.6 118.2 182.8 119.1 184 119.8 185 121V122H-2Z" opacity=".84"/>
+<path fill="#f7f3e8" d="M0 109L134 107 123 104 280 107 116 114 264 114 374 116 275 120 412 120 258 122 130 119 138 116 34 117 78 114Z"/>
+<use xlink:href="#gull" transform="translate(212 53) rotate(8) scale(0.67)"/>
+<use xlink:href="#gull" transform="translate(244 36) rotate(-4) scale(0.44)"/>
+<g class="boat">
+<path fill="#222f2d" d="M203 115Q229 119 264 114L253 121 216 121ZM237 112L236 64Q226 76 217 111Z"/>
+<path fill="#52695f" d="M239 76L240 112 254 110Q240 88 239 76Z"/>
+<path fill="none" d="M237 66V117" stroke="#222f2d" stroke-width="1.5" opacity="1"/>
+<path fill="#52695f" d="M211 125L260 123 246 126ZM223 132L238 130 245 132ZM226 138L239 136 239 138Z" opacity=".6"/>
+</g>
+<path fill="#52695f" d="M12 126H201L109 128ZM0 135L118 133 151 135ZM141 138L203 136 289 138ZM279 126L333 124 371 126Z" opacity=".74"/>
+<rect x="260" width="134" height="145" fill="url(#wash)"/>
+<g class="waves">
+<path fill="none" d="M851 154C968 148 1006 63 1087 78S1207 58 1250 47" stroke="#52695f" stroke-width="1.2" opacity="0.2"/>
+<path fill="none" d="M851 156C968 145 1006 68 1087 82S1207 64 1250 51" stroke="#52695f" stroke-width="1.2" opacity="0.2"/>
+<path fill="none" d="M851 158C968 142 1006 73 1087 86S1207 70 1250 55" stroke="#52695f" stroke-width="1.2" opacity="0.3"/>
+<path fill="none" d="M851 160C968 139 1006 78 1087 90S1207 76 1250 59" stroke="#52695f" stroke-width="1.2" opacity="0.3"/>
+<path fill="none" d="M851 162C968 136 1006 83 1087 94S1207 82 1250 63" stroke="#52695f" stroke-width="1.2" opacity="0.3"/>
+<path fill="none" d="M851 164C968 133 1006 88 1087 98S1207 88 1250 67" stroke="#52695f" stroke-width="1.2" opacity="0.3"/>
+<path fill="none" d="M851 166C968 130 1006 93 1087 102S1207 94 1250 71" stroke="#52695f" stroke-width="1.2" opacity="0.4"/>
+<path fill="none" d="M851 168C968 127 1006 98 1087 106S1207 100 1250 75" stroke="#52695f" stroke-width="1.2" opacity="0.4"/>
+<path fill="none" d="M851 170C968 124 1006 103 1087 110S1207 106 1250 79" stroke="#52695f" stroke-width="1.2" opacity="0.4"/>
+<path fill="none" d="M851 172C968 121 1006 108 1087 114S1207 112 1250 83" stroke="#52695f" stroke-width="1.2" opacity="0.4"/>
+<path fill="none" d="M851 174C968 118 1006 113 1087 118S1207 118 1250 87" stroke="#52695f" stroke-width="1.2" opacity="0.5"/>
+<path fill="none" d="M851 176C968 115 1006 118 1087 122S1207 124 1250 91" stroke="#52695f" stroke-width="1.2" opacity="0.5"/>
+<path fill="none" d="M851 178C968 112 1006 123 1087 126S1207 130 1250 95" stroke="#52695f" stroke-width="1.2" opacity="0.5"/>
+<path fill="none" d="M851 180C968 109 1006 128 1087 130S1207 136 1250 99" stroke="#52695f" stroke-width="1.2" opacity="0.5"/>
+<path fill="none" d="M851 182C968 106 1006 133 1087 134S1207 142 1250 103" stroke="#52695f" stroke-width="1.2" opacity="0.6"/>
+<path fill="none" d="M851 184C968 103 1006 138 1087 138S1207 148 1250 107" stroke="#52695f" stroke-width="1.2" opacity="0.6"/>
+<path fill="none" d="M851 186C968 100 1006 143 1087 142S1207 154 1250 111" stroke="#52695f" stroke-width="1.2" opacity="0.6"/>
+<path fill="none" d="M851 188C968 97 1006 148 1087 146S1207 160 1250 115" stroke="#52695f" stroke-width="1.2" opacity="0.6"/>
+<path fill="none" d="M851 190C968 94 1006 153 1087 150S1207 166 1250 119" stroke="#52695f" stroke-width="1.2" opacity="0.7"/>
+<path fill="none" d="M851 192C968 91 1006 158 1087 154S1207 172 1250 123" stroke="#52695f" stroke-width="1.2" opacity="0.7"/>
+<path fill="none" d="M851 194C968 88 1006 163 1087 158S1207 178 1250 127" stroke="#52695f" stroke-width="1.2" opacity="0.7"/>
+<path fill="none" d="M851 196C968 85 1006 168 1087 162S1207 184 1250 131" stroke="#52695f" stroke-width="1.2" opacity="0.7"/>
+<path fill="none" d="M851 198C968 82 1006 173 1087 166S1207 190 1250 135" stroke="#52695f" stroke-width="1.2" opacity="0.8"/>
+<path fill="none" d="M807 181Q932 91 1018 122T1240 33" stroke="#222f2d" stroke-width="1.4" opacity="0.6"/>
+<path fill="none" d="M807 184Q932 93 1018 125T1240 43" stroke="#222f2d" stroke-width="1.4" opacity="0.6"/>
+<path fill="none" d="M807 187Q932 95 1018 128T1240 53" stroke="#222f2d" stroke-width="1.4" opacity="0.6"/>
+<path fill="none" d="M807 190Q932 97 1018 131T1240 63" stroke="#222f2d" stroke-width="1.4" opacity="0.6"/>
+<path fill="none" d="M807 193Q932 99 1018 134T1240 73" stroke="#222f2d" stroke-width="1.4" opacity="0.6"/>
+<path fill="none" d="M807 196Q932 101 1018 137T1240 83" stroke="#222f2d" stroke-width="1.4" opacity="0.6"/>
+<path fill="none" d="M807 199Q932 103 1018 140T1240 93" stroke="#222f2d" stroke-width="1.4" opacity="0.6"/>
+<path fill="none" d="M807 202Q932 105 1018 143T1240 103" stroke="#222f2d" stroke-width="1.4" opacity="0.6"/>
+<path fill="none" d="M807 205Q932 107 1018 146T1240 113" stroke="#222f2d" stroke-width="1.4" opacity="0.6"/>
+<path fill="none" d="M807 208Q932 109 1018 149T1240 123" stroke="#222f2d" stroke-width="1.4" opacity="0.6"/>
+<path fill="none" d="M807 211Q932 111 1018 152T1240 133" stroke="#222f2d" stroke-width="1.4" opacity="0.6"/>
+<path fill="none" d="M807 214Q932 113 1018 155T1240 143" stroke="#222f2d" stroke-width="1.4" opacity="0.6"/>
+<path fill="none" d="M807 217Q932 115 1018 158T1240 153" stroke="#222f2d" stroke-width="1.4" opacity="0.6"/>
+</g>
+<text x="600" y="80" class="motto" font-family="'Times New Roman', 'Liberation Serif', Georgia, serif" font-size="37" fill="#222f2d" text-anchor="middle" font-style="italic" textLength="518" lengthAdjust="spacingAndGlyphs">Stay curious. Learn with intention.</text>
+<text x="600" y="122" class="edition" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="16" fill="#853629" letter-spacing="4" text-anchor="middle">A WORK IN PROGRESS</text>
+<rect width="100%" height="100%" opacity="0.16" filter="url(#grain)" style="mix-blend-mode:multiply"/>
+</svg>

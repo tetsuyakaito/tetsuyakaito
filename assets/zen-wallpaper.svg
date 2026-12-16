@@ -1,1 +1,111 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="150" viewBox="0 0 480 150" role="img" aria-label="Illustrative ASCII wave artwork"><rect width="480" height="150" rx="6" fill="#eeeae0"/><text x="25" y="29" font-family="monospace" font-size="11" letter-spacing="2" fill="#50564f">01 / ASCII RENDERING</text><g font-family="monospace" font-size="10.5" xml:space="preserve"><text x="25" y="48" fill="#8e4035">              ..::..              </text><text x="25" y="59" fill="#8e4035">           .:-=++++=-:.           </text><text x="25" y="70" fill="#8e4035">       .:-+*##%%%%##*+-:.         </text><text x="25" y="81" fill="#515c54">    .:-=*#%@@@%#*+===--:..        </text><text x="25" y="92" fill="#515c54">   .-=+*##%@%#+-:.       ..       </text><text x="25" y="103" fill="#515c54"> .:--==+**#%#+:.     .:-=-:.      </text><text x="25" y="114" fill="#515c54"> ..::---=++*#*+=-::-=+*#*+=-:.    </text><text x="25" y="125" fill="#515c54">     ..::---==++**####*+=-:..     </text></g><rect x="318" y="38" width="135" height="83" rx="4" fill="none" stroke="#a5a59a"/><circle cx="420" cy="60" r="10" fill="#b64536"/><path d="M325 112L350 89 364 100 390 70 423 100 446 82V112Z" fill="#777f72"/><text x="318" y="135" font-family="monospace" font-size="10" fill="#766c60">IMAGE → GLYPHS</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="264" viewBox="0 0 1200 264" role="img" aria-labelledby="title desc">
+<title id="title">ASCII Wallpaper Engine</title>
+<desc id="desc">An illustrated wave of letters and symbols crosses the sun, using the ten-character ramp from the converter.</desc>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+
+  @keyframes tide { to { transform: translate(-8px,4px) } }
+  @keyframes flow { to { transform: translate(12px,-3px) } }
+  @keyframes shine { to { opacity:.3 } }
+  .swell { animation: tide 6s ease-in-out infinite alternate }
+  .current { animation: flow 8s ease-in-out -3s infinite alternate }
+  .glint { animation: shine 4s ease-in-out -1s infinite alternate }
+
+}
+@media (max-width: 580px) {
+  .stack { display:none }
+  .category { font-size:30px;letter-spacing:1px }
+  .project { transform:translateY(31px) }
+  .label { font-size:62px }
+}
+</style>
+<defs>
+<linearGradient id="paper" x2="0" y2="1"><stop offset="0%" stop-color="#f8f5ec"/><stop offset="50%" stop-color="#f4f0e4"/><stop offset="100%" stop-color="#efe9d9"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop offset="0%" stop-color="#bf3724"/><stop offset="50%" stop-color="#d6492f"/><stop offset="100%" stop-color="#d85f43"/></linearGradient>
+<filter id="grain" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
+  <feTurbulence type="fractalNoise" baseFrequency=".48" numOctaves="3" seed="12" stitchTiles="stitch"/>
+  <feColorMatrix type="saturate" values="0"/>
+</filter>
+
+<clipPath id="disc">
+<circle cx="967" cy="109" r="78" fill="#b43725"/></clipPath>
+<clipPath id="cut">
+<path d="M500 0H1200V264H500Z"/></clipPath>
+</defs>
+<rect width="100%" height="100%" fill="url(#paper)"/>
+<circle cx="967" cy="109" r="78" fill="url(#sun)"/>
+<g clip-path="url(#disc)" class="glint">
+<path fill="#f7f3e8" d="M864 99h201v1H864Z"/>
+<path fill="#f7f3e8" d="M864 109h201v1.4H864Z"/>
+<path fill="#f7f3e8" d="M864 119h201v1.9H864Z"/>
+<path fill="#f7f3e8" d="M864 129h201v2.3H864Z"/>
+<path fill="#f7f3e8" d="M864 139h201v2.7H864Z"/>
+<path fill="#f7f3e8" d="M864 149h201v3.2H864Z"/>
+<path fill="#f7f3e8" d="M864 159h201v3.6H864Z"/>
+<path fill="#f7f3e8" d="M864 169h201v4H864Z"/>
+<path fill="#f7f3e8" d="M864 179h201v4.4H864Z"/>
+</g>
+<g class="current" clip-path="url(#cut)">
+<path fill="none" d="M518 278C756 221 755 14 953 132S1221 121 1283 86" stroke="#52695f" stroke-width="1" opacity="0.37"/>
+<path fill="none" d="M518 280C756 215 755 21 953 136S1221 113 1283 83" stroke="#52695f" stroke-width="1" opacity="0.37"/>
+<path fill="none" d="M518 282C756 209 755 28 953 140S1221 105 1283 80" stroke="#52695f" stroke-width="1" opacity="0.37"/>
+<path fill="none" d="M518 284C756 203 755 35 953 144S1221 97 1283 77" stroke="#52695f" stroke-width="1" opacity="0.37"/>
+<path fill="none" d="M518 286C756 197 755 42 953 148S1221 89 1283 74" stroke="#52695f" stroke-width="1" opacity="0.37"/>
+<path fill="none" d="M518 288C756 191 755 49 953 152S1221 81 1283 71" stroke="#52695f" stroke-width="1" opacity="0.37"/>
+<path fill="none" d="M518 290C756 185 755 56 953 156S1221 73 1283 68" stroke="#52695f" stroke-width="1" opacity="0.37"/>
+<path fill="none" d="M518 292C756 179 755 63 953 160S1221 65 1283 65" stroke="#52695f" stroke-width="1" opacity="0.37"/>
+<path fill="none" d="M518 294C756 173 755 70 953 164S1221 57 1283 62" stroke="#52695f" stroke-width="1" opacity="0.37"/>
+<path fill="none" d="M518 296C756 167 755 77 953 168S1221 49 1283 59" stroke="#52695f" stroke-width="1" opacity="0.37"/>
+<path fill="none" d="M518 298C756 161 755 84 953 172S1221 41 1283 56" stroke="#52695f" stroke-width="1" opacity="0.37"/>
+<path fill="none" d="M518 300C756 155 755 91 953 176S1221 33 1283 53" stroke="#52695f" stroke-width="1" opacity="0.37"/>
+<path fill="none" d="M518 302C756 149 755 98 953 180S1221 25 1283 50" stroke="#52695f" stroke-width="1" opacity="0.37"/>
+<path fill="none" d="M518 304C756 143 755 105 953 184S1221 17 1283 47" stroke="#52695f" stroke-width="1" opacity="0.37"/>
+<path fill="none" d="M518 306C756 137 755 112 953 188S1221 9 1283 44" stroke="#52695f" stroke-width="1" opacity="0.37"/>
+<path fill="none" d="M518 308C756 131 755 119 953 192S1221 1 1283 41" stroke="#52695f" stroke-width="1" opacity="0.37"/>
+</g>
+<g class="swell">
+<text x="554" y="24" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14.4" fill="#344e42" font-weight="bold" xml:space="preserve" textLength="688" lengthAdjust="spacingAndGlyphs">                                                              .                       </text>
+<text x="554" y="37" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14.4" fill="#222f2d" font-weight="bold" xml:space="preserve" textLength="688" lengthAdjust="spacingAndGlyphs">                                                                  .                   </text>
+<text x="554" y="50" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14.4" fill="#222f2d" font-weight="bold" xml:space="preserve" textLength="688" lengthAdjust="spacingAndGlyphs">                                                           ........                   </text>
+<text x="554" y="63" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14.4" fill="#222f2d" font-weight="bold" xml:space="preserve" textLength="688" lengthAdjust="spacingAndGlyphs">                                                            .:--:...                  </text>
+<text x="554" y="76" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14.4" fill="#344e42" font-weight="bold" xml:space="preserve" textLength="688" lengthAdjust="spacingAndGlyphs">                                                          .:-+*%%+-..                 </text>
+<text x="554" y="89" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14.4" fill="#222f2d" font-weight="bold" xml:space="preserve" textLength="688" lengthAdjust="spacingAndGlyphs">                            ..                     . . ..:-+##%%**%=.                 </text>
+<text x="554" y="102" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14.4" fill="#222f2d" font-weight="bold" xml:space="preserve" textLength="688" lengthAdjust="spacingAndGlyphs">                       ..... .                     .....-=%#%%**++++-:               .</text>
+<text x="554" y="115" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14.4" fill="#222f2d" font-weight="bold" xml:space="preserve" textLength="688" lengthAdjust="spacingAndGlyphs">                     ...:-:--..                   ..:-==%@#%*+==---+=-.            .  </text>
+<text x="554" y="128" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14.4" fill="#344e42" font-weight="bold" xml:space="preserve" textLength="688" lengthAdjust="spacingAndGlyphs">                 ....:-=+*%%*=:..              ...--+*@@#%%+=---:::-+=-. .        ...:</text>
+<text x="554" y="141" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14.4" fill="#222f2d" font-weight="bold" xml:space="preserve" textLength="688" lengthAdjust="spacingAndGlyphs">               ...:--+%####@@@*-: ..         ..::=*@@@@#%*=--::-:::-=+#-...      ..::-</text>
+<text x="554" y="154" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14.4" fill="#222f2d" font-weight="bold" xml:space="preserve" textLength="688" lengthAdjust="spacingAndGlyphs">              ...::==*%%#%%#####=:.         ..:=%@#@##%*+==----:::-:-+*%-....  ..:=+%+</text>
+<text x="554" y="167" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14.4" fill="#222f2d" font-weight="bold" xml:space="preserve" textLength="688" lengthAdjust="spacingAndGlyphs">              ..::-==**%%*%***%%*+:..  . .  .-+@##%#**+==----:::::-:-=*%%-:....:-*%*++</text>
+<text x="554" y="180" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14.4" fill="#344e42" font-weight="bold" xml:space="preserve" textLength="688" lengthAdjust="spacingAndGlyphs">             ...::-==++*+++====++++-.... ..:-%###%**+====---::.:::--==+%@@=---=+%%*++=</text>
+<text x="554" y="193" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14.4" fill="#222f2d" font-weight="bold" xml:space="preserve" textLength="688" lengthAdjust="spacingAndGlyphs">              ...:--==+++=====--=+=*-....::+#@#%**++==-----:.. ..::-==+*%#@@%%#%*+==-:</text>
+<text x="554" y="206" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14.4" fill="#222f2d" font-weight="bold" xml:space="preserve" textLength="688" lengthAdjust="spacingAndGlyphs">             ....::-==========-:--==#=---=*##%**++====---::.......::-==+*%####%*+=-:::</text>
+<text x="554" y="219" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14.4" fill="#222f2d" font-weight="bold" xml:space="preserve" textLength="688" lengthAdjust="spacingAndGlyphs">             ...::--===+==------::-=+*#%####%**++=+=---:..  ..::::::-==++*****+=-::::-</text>
+<text x="554" y="232" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14.4" fill="#344e42" font-weight="bold" xml:space="preserve" textLength="688" lengthAdjust="spacingAndGlyphs">            ...:::--===---:::::::::-=**%#%%%*++===---::....:.::::-::--+++==++=--::::--</text>
+<text x="554" y="245" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14.4" fill="#222f2d" font-weight="bold" xml:space="preserve" textLength="688" lengthAdjust="spacingAndGlyphs">            ...::::----::......::-:-=+**%%%+++==--:::.. ...::....:-::--=====--:::::--:</text>
+<text x="554" y="258" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14.4" fill="#222f2d" font-weight="bold" xml:space="preserve" textLength="688" lengthAdjust="spacingAndGlyphs">            .....:::::....:....::---==+***++=+=--:....:.:.:... ....::-:-==--:::-::::::</text>
+</g>
+<g class="current">
+<path fill="none" d="M530 274C703 224 707 151 865 198S1076 232 1219 127" stroke="#52695f" stroke-width="1.2" opacity="0.54"/>
+<path fill="none" d="M530 277C703 228 707 157 865 202S1076 237 1219 135" stroke="#fbf8ee" stroke-width="1.2" opacity="0.54"/>
+<path fill="none" d="M530 280C703 232 707 163 865 206S1076 242 1219 143" stroke="#52695f" stroke-width="1.2" opacity="0.54"/>
+<path fill="none" d="M530 283C703 236 707 169 865 210S1076 247 1219 151" stroke="#52695f" stroke-width="1.2" opacity="0.54"/>
+<path fill="none" d="M530 286C703 240 707 175 865 214S1076 252 1219 159" stroke="#fbf8ee" stroke-width="1.2" opacity="0.54"/>
+<path fill="none" d="M530 289C703 244 707 181 865 218S1076 257 1219 167" stroke="#52695f" stroke-width="1.2" opacity="0.54"/>
+<path fill="none" d="M530 292C703 248 707 187 865 222S1076 262 1219 175" stroke="#52695f" stroke-width="1.2" opacity="0.54"/>
+<path fill="none" d="M530 295C703 252 707 193 865 226S1076 267 1219 183" stroke="#fbf8ee" stroke-width="1.2" opacity="0.54"/>
+<path fill="none" d="M530 298C703 256 707 199 865 230S1076 272 1219 191" stroke="#52695f" stroke-width="1.2" opacity="0.54"/>
+<path fill="none" d="M530 301C703 260 707 205 865 234S1076 277 1219 199" stroke="#52695f" stroke-width="1.2" opacity="0.54"/>
+<path fill="none" d="M530 304C703 264 707 211 865 238S1076 282 1219 207" stroke="#fbf8ee" stroke-width="1.2" opacity="0.54"/>
+<path fill="none" d="M530 307C703 268 707 217 865 242S1076 287 1219 215" stroke="#52695f" stroke-width="1.2" opacity="0.54"/>
+</g>
+<!-- Project title -->
+<g class="project">
+<text x="62" y="68" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="23" fill="#b43725" >01</text>
+<path fill="none" d="M105 61H154" stroke="#b43725" stroke-width="1.7" opacity="1"/>
+<text x="173" y="67" class="category" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="18" fill="#222f2d" letter-spacing="3">CREATIVE COMPUTING</text>
+<text x="59" y="148" class="label" font-family="'Times New Roman', 'Liberation Serif', Georgia, serif" font-size="56" fill="#222f2d" letter-spacing="-1.9" textLength="531" lengthAdjust="spacingAndGlyphs">ASCII Wallpaper Engine</text>
+<path fill="none" d="M609 137l21 -21m-20 0h20v20" stroke="#b43725" stroke-width="2.7" opacity="1"/>
+<text x="62" y="207" class="stack" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="19" fill="#41584f" >Python   /   Pillow   /   Pygame   /   PyAV</text>
+</g>
+<rect width="100%" height="100%" opacity="0.162" filter="url(#grain)" style="mix-blend-mode:multiply"/>
+</svg>

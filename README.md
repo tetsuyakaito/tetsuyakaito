@@ -1,84 +1,48 @@
-<div align="center">
-  <img src="./assets/zen-header.svg" width="100%" alt="Aditya Nigam — learner interested in open source, Linux and creative computing; Japanese ink-inspired mountain landscape" />
-  <p><b>学び</b> · Learning, always.</p>
-  <p><a href="https://github.com/tetsuyakaito?tab=repositories">Repositories</a> &nbsp;·&nbsp; <a href="https://github.com/tetsuyakaito?tab=overview">Activity</a></p>
-</div>
+<p align="center">
+  <img src="./assets/zen-header.svg" width="100%" alt="Aditya Nigam · Open source, Linux and creative computing. ASCII ripples meet a torii gate beneath Mount Fuji." />
+</p>
 
-## 01 / About me
+<p align="center"><b>学び</b> &nbsp; <i>Learning, always.</i></p>
 
-I'm **Aditya Nigam**, a learner interested in **open-source software, Linux, and creative computing**. I enjoy building tools, experimenting with how software works, and learning through hands-on projects.
+I'm **Aditya Nigam**. I learn by tinkering with my Arch Linux desktop, making pictures out of text, and building open-source tools that help me find my way around unfamiliar code.
 
-I'm particularly drawn to Linux desktop customization, ASCII art, rendering, and developer tools. I also explore AI through practical experiments and hackathons.
+## Selected work
 
-## 02 / Featured projects
+<a href="https://github.com/tetsuyakaito/ascii-wallpaper"><img src="./assets/zen-wallpaper.svg" width="100%" alt="Explore ASCII Wallpaper Engine on GitHub · Python, Pillow, Pygame and PyAV" /></a>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**How much of a landscape can ten characters hold?** [ASCII Wallpaper Engine](https://github.com/tetsuyakaito/ascii-wallpaper) turns images and video into colored text in a Linux preview window. The renderer measures how much ink each character covers in the chosen font to preserve light and shadow.
 
-<a href="https://github.com/tetsuyakaito/ascii-wallpaper"><img src="./assets/zen-wallpaper.svg" width="100%" alt="Conceptual ASCII wave illustration, not a project screenshot" /></a>
+[Landscape demo](https://github.com/tetsuyakaito/ascii-wallpaper#in-action) &nbsp; · &nbsp; [Font calibration](https://github.com/tetsuyakaito/ascii-wallpaper/blob/46646d6e1cee3b531ab9f344de5663eb2c2cf15e/renderer.py#L340-L378)
 
-<h3><a href="https://github.com/tetsuyakaito/ascii-wallpaper">ASCII Wallpaper Engine</a></h3>
-<p>An Arch Linux experiment transforming images into animated, colored ASCII art.</p>
-<ul>
-<li>Image-to-character conversion</li>
-<li>Pygame animation and live preview</li>
-<li>GIF generation</li>
-<li>Glyph-density and visual quality analysis</li>
-</ul>
-<p>Exploring the relationship between image fidelity, typography, and rendering performance.</p>
-<p><code>Python</code> · <code>Pillow</code> · <code>Pygame</code> · <code>Linux</code></p>
-<a href="https://github.com/tetsuyakaito/ascii-wallpaper">Explore the engine →</a>
+<a href="https://github.com/tetsuyakaito/patch-pilot"><img src="./assets/zen-patchpilot.svg" width="100%" alt="Explore PatchPilot on GitHub · Python, Gemma, FastAPI and React" /></a>
 
+**Where do I start with a new issue?** I built [PatchPilot](https://github.com/tetsuyakaito/patch-pilot) for an MLH Hacktoberfest Hack Day. Give it a GitHub issue and Gemma drafts a contribution plan. PatchPilot checks each quotation against the cited lines at a specific commit. The proposed fix still needs testing.
 
-</td>
-<td width="50%" valign="top">
+[Issue walkthrough](https://github.com/tetsuyakaito/patch-pilot/blob/main/docs/DEMO.md) &nbsp; · &nbsp; [Citation checks](https://github.com/tetsuyakaito/patch-pilot/blob/ceec50fdf7ce7b23c091c1e2bc365462009b0944/backend/app/verification.py#L36-L47)
 
-<a href="https://github.com/tetsuyakaito/patch-pilot"><img src="./assets/zen-patchpilot.svg" width="100%" alt="Conceptual source code branching and evidence validation illustration" /></a>
+## Other experiments
 
-<h3><a href="https://github.com/tetsuyakaito/patch-pilot">PatchPilot</a></h3>
-<p>An AI-assisted tool for exploring open-source issues and planning contributions.</p>
-<ul>
-<li>Commit-pinned repository retrieval</li>
-<li>Source-grounded contribution guidance</li>
-<li>Deterministic citation verification</li>
-</ul>
-<p>Built during an MLH Hacktoberfest Hack Day to explore how AI can support open-source contributors.</p>
-<p><code>Python</code> · <code>Gemma</code> · <code>FastAPI</code> · <code>React</code></p>
-<a href="https://github.com/tetsuyakaito/patch-pilot">Explore the project →</a>
+- [**Qiskit Fall Fest 2026**](https://github.com/tetsuyakaito/qff2026-psq2-qsvm) · A six-qubit quantum kernel and a classical SVM scored nearly the same in five-fold cross-validation. [See the results](https://github.com/tetsuyakaito/qff2026-psq2-qsvm/blob/main/results.md).
+- [**Unqueue**](https://github.com/tetsuyakaito/unqueue-Google-Solution-Hunt-) · An on-device crowd counter that averages five readings to smooth out fluctuations in the video.
+- [**HealthMAxxer**](https://github.com/tetsuyakaito/HealthMAxxer) · A React and FastAPI prototype that brings meal photo analysis and live vitals into one dashboard.
+- [**Sales forecasting**](https://github.com/tetsuyakaito/singularity-ecommerce-sales-forecasting) · I tested four forecasts on the final 60 days of sales, using yesterday’s revenue as the baseline.
 
-</td>
-</tr>
-</table>
+## What I'm learning
 
-## 03 / Hackathons & other experiments
+I'm working through [pointers and structs in C](https://github.com/tetsuyakaito/C-learning) alongside my Python and TypeScript projects. On Linux, I'm exploring how font choice and frame timing affect the way ASCII animations feel.
 
-| Project | What I explored |
-| :--- | :--- |
-| [**Qiskit Fall Fest 2026 — QSVM**](https://github.com/tetsuyakaito/qff2026-psq2-qsvm) | Hackathon project comparing quantum-kernel classification with a classical SVM baseline, including reproducible fidelity benchmarks. |
-| [**HealthMAxxer**](https://github.com/tetsuyakaito/HealthMAxxer) | Full-stack wellness prototype using Gemini, FastAPI, and React for AI-assisted triage, meal analysis, and vitals monitoring. |
-| [**Sales Forecasting**](https://github.com/tetsuyakaito/singularity-ecommerce-sales-forecasting) | Time-series feature engineering and chronological model evaluation against a naive forecasting baseline. |
+<details>
+<summary>Tools I use</summary>
 
-## 04 / Tools & technologies
+- **Desktop and development** · Arch Linux, Git, GitHub, Docker
+- **Rendering** · Pillow, Pygame, PyAV
+- **Web** · React, Vite, Tailwind CSS, FastAPI, Pydantic, SQLite
+- **Experiments** · scikit-learn, Qiskit, Gemma, YOLO
 
-<sub>Tools I have worked with and continue to learn.</sub>
+</details>
 
-| Area | Technologies |
-| :--- | :--- |
-| Languages | Python · TypeScript · C |
-| Linux & development tools | Arch Linux · Git · GitHub · Docker |
-| Creative computing | Pillow · Pygame |
-| Web & APIs | React · Vite · Tailwind CSS · FastAPI · Pydantic · SQLite |
-| AI / ML experiments | scikit-learn · Gemma · Gemini · Qiskit |
+<p align="center"><a href="https://github.com/tetsuyakaito?tab=repositories">All repositories</a> &nbsp; · &nbsp; <a href="https://github.com/tetsuyakaito?tab=overview">Activity</a></p>
 
-## 05 / Learning focus
-
-- Open-source contribution workflows and useful developer tools
-- Linux desktop customization, ASCII rendering, and creative coding
-- Software fundamentals, performance, and practical experimentation
-
-[Explore all my repositories →](https://github.com/tetsuyakaito?tab=repositories)
-
-<div align="center">
+<p align="center">
   <img src="./assets/zen-footer.svg" width="100%" alt="Stay curious. Learn with intention. A work in progress." />
-</div>
+</p>
