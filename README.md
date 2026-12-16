@@ -1,88 +1,90 @@
 <div align="center">
-  <img src="./assets/terminal.svg" width="100%" alt="Aditya Nigam — Arch Linux inspired terminal: AI/ML, Python, TypeScript, React, FastAPI and Docker" />
+  <img src="./assets/neural-header.svg" width="100%" alt="Aditya Nigam — learner exploring AI systems, quantum machine learning and Linux" />
+  <p><a href="https://github.com/tetsuyakaito?tab=repositories">Repositories</a> · <a href="https://github.com/tetsuyakaito?tab=overview">GitHub activity</a></p>
 </div>
 
-<!-- Everything below is native GitHub Markdown. No external image services needed. -->
+## About me
 
-### `❯ cat about.md`
+I'm **Aditya Nigam**, a learner exploring artificial intelligence, quantum machine learning, and Linux. I learn through hands-on projects, experimentation, and understanding the fundamentals behind the tools I use.
 
-I'm **Aditya Nigam**, a developer exploring the intersection of intelligent systems, machine learning and full-stack engineering. I enjoy turning experiments into usable software, working with Linux, and understanding how things work beneath the interface.
+My interests include evidence-grounded AI, reproducible ML experiments, and creative computing.
 
-> Learn the fundamentals. Build something useful. Make it reproducible.
-
-### `❯ ls ~/projects/featured`
+## Featured projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**01 / QUANTUM MACHINE LEARNING**
+<sub><b>01 / QUANTUM MACHINE LEARNING</b></sub>
 
 ### [Qiskit Fall Fest 2026 — QSVM](https://github.com/tetsuyakaito/qff2026-psq2-qsvm)
 
-High-dimensional quantum-kernel classification with ideal and noisy quantum models, a classical RBF-SVM baseline, and Bell-state and QFT fidelity benchmarks.
+Quantum-kernel classification on high-dimensional data, comparing ideal and noisy quantum models against a classical RBF-SVM.
 
-`Qiskit` · `Python` · `Quantum ML`
+- Ideal quantum: **72.90%**
+- Noisy quantum: **72.66%**
+- Classical baseline: **72.74%**
 
-**0.7290** ideal quantum-kernel CV balanced accuracy · **0.7274** classical baseline.
+<sub>Five-fold training CV balanced accuracy; not hidden-test results. No quantum advantage claimed.</sub>
 
-<sub>Five-fold training CV; no quantum advantage claimed.</sub>
+Includes Bell-state and QFT fidelity benchmarks and a reproducible notebook.
 
-[Explore the experiments ↗](https://github.com/tetsuyakaito/qff2026-psq2-qsvm)
+`Qiskit` · `Python` · `scikit-learn`
+
+[Explore repository →](https://github.com/tetsuyakaito/qff2026-psq2-qsvm)
 
 </td>
 <td width="50%" valign="top">
 
-**02 / LINUX & CREATIVE COMPUTING**
+<sub><b>02 / CREATIVE COMPUTING</b></sub>
 
 ### [ASCII Wallpaper Engine](https://github.com/tetsuyakaito/ascii-wallpaper)
 
-An Arch Linux project exploring animated ASCII art: converts images into colored character grids, renders motion with Pygame, and generates GIF previews.
+An Arch Linux experiment turning images into animated, colored ASCII art.
+
+- Image-to-character conversion
+- Pygame animation and live preview
+- GIF generation
+- Glyph-density and visual quality analysis
+
+Exploring the relationship between image fidelity, typography and rendering performance.
 
 `Python` · `Pillow` · `Pygame` · `Linux`
 
-Focus: visual fidelity, glyph mapping and rendering performance.
-
-[Explore the engine ↗](https://github.com/tetsuyakaito/ascii-wallpaper)
+[Explore repository →](https://github.com/tetsuyakaito/ascii-wallpaper)
 
 </td>
 </tr>
 </table>
 
-### `❯ ls -la ~/projects`
+## Other selected projects
 
-| Repository | What it does | Focus |
-| :--- | :--- | :--- |
-| [**PatchPilot**](https://github.com/tetsuyakaito/patch-pilot) | Evidence-first AI assistant for open-source contributions, with commit-pinned source retrieval and deterministic citation checks. | `Gemma` `FastAPI` `React` |
-| [**HealthMAxxer**](https://github.com/tetsuyakaito/HealthMAxxer) | Health and wellness prototype combining AI-assisted triage, meal image analysis and real-time vitals monitoring. | `Gemini` `TypeScript` `Python` |
-| [**Sales Forecasting**](https://github.com/tetsuyakaito/singularity-ecommerce-sales-forecasting) | Daily revenue forecasting with lagged features and chronological evaluation against a naive baseline. | `Python` `Time series` `ML` |
+| Project | What I explored |
+| :--- | :--- |
+| [**PatchPilot**](https://github.com/tetsuyakaito/patch-pilot) | Evidence-grounded AI for open-source contribution planning, with commit-pinned retrieval and deterministic source citation checks. |
+| [**HealthMAxxer**](https://github.com/tetsuyakaito/HealthMAxxer) | Full-stack wellness prototype using Gemini, FastAPI and React for AI-assisted triage, meal analysis and vitals monitoring. |
+| [**Sales Forecasting**](https://github.com/tetsuyakaito/singularity-ecommerce-sales-forecasting) | Time-series feature engineering and chronological model evaluation against a naive forecasting baseline. |
 
-[Browse all repositories →](https://github.com/tetsuyakaito?tab=repositories)
+## Tools & technologies
 
-### `❯ pacman -Q --explicit`
+<sub>Technologies I have worked with and continue to learn.</sub>
 
-```text
-languages/      Python · TypeScript · C
-frontend/       React · Vite · Tailwind CSS
-backend/        FastAPI · Pydantic · SQLite
-aiml/           Gemini · Gemma · Qiskit · scikit-learn
-tooling/        Git · GitHub · Docker · Linux
-```
+| Area | Technologies |
+| :--- | :--- |
+| Languages | Python · TypeScript · C |
+| AI / ML | Qiskit · scikit-learn · Gemma · Gemini |
+| Web & APIs | React · Vite · Tailwind CSS · FastAPI · Pydantic |
+| Creative computing | Pillow · Pygame |
+| Development tools | Linux · Git · GitHub · Docker · SQLite |
 
-### `❯ cat ~/focus.txt`
+## Learning focus
 
-```text
-[01]  Evidence-grounded AI and open-weight models
-[02]  Quantum machine learning and reproducible experiments
-[03]  Linux, ASCII rendering and creative computing
-```
+- Quantum kernels, machine learning fundamentals and reproducible evaluation
+- AI agents, model grounding and reliable software systems
+- Linux, rendering pipelines and creative coding
 
-### `❯ git log --oneline`
-
-[View my GitHub activity ↗](https://github.com/tetsuyakaito?tab=overview)
-
----
+[Explore all my repositories →](https://github.com/tetsuyakaito?tab=repositories)
 
 <div align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Terminal session: stay curious, keep building" />
+  <img src="./assets/neural-footer.svg" width="100%" alt="Learn continuously. Build with curiosity." />
 </div>
