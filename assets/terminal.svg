@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420" role="img" aria-labelledby="title desc">
+<title id="title">Aditya Nigam — Arch Linux inspired developer terminal</title><desc id="desc">Terminal displaying developer name, interests, languages, and tools.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#131923"/><stop offset="1" stop-color="#0c1018"/></linearGradient><linearGradient id="arch" x1="0" x2="0.8" y2="1"><stop stop-color="#7dd3fc"/><stop offset="1" stop-color="#1793d1"/></linearGradient></defs>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="url(#bg)" stroke="#344155" stroke-width="2"/>
+<path d="M15 2H905Q918 2 918 15V44H2V15Q2 2 15 2" fill="#202938"/>
+<g fill="#fc6475"><circle cx="23" cy="23" r="5.5"/><circle cx="42" cy="23" r="5.5" fill="#e8b76a"/><circle cx="61" cy="23" r="5.5" fill="#8bcf9c"/></g>
+<g font-family="monospace" font-size="12" fill="#9baac1"><text x="460" y="27" text-anchor="middle">tetsuyakaito@archlinux: ~</text><text x="888" y="27" text-anchor="end">01 / PROFILE</text></g>
+<path d="M2 44H918" stroke="#344155"/>
+<g font-family="monospace" font-size="17"><text x="28" y="77" fill="#88d5ff">❯ <tspan fill="#cbd5e1">fastfetch</tspan></text></g>
+<!-- Original stylized mountain/Arch-inspired geometric mark -->
+<path d="M180 105 310 333 222 288 180 201 138 288 50 333Z" fill="url(#arch)"/>
+<path d="M180 105 180 201 138 288 50 333Z" fill="#8ad9ff" opacity=".20"/>
+<path d="M104 236 129 221 142 196 124 210Z" fill="#0e141d"/>
+<text x="180" y="359" text-anchor="middle" font-family="monospace" font-size="12" letter-spacing="4" fill="#7dd3fc">ARCH LINUX</text>
+<g font-family="monospace" font-size="17" fill="#d5deed">
+<text x="350" y="119" font-size="24" font-weight="bold" fill="#7dd3fc">aditya<tspan fill="#94a3b8">@</tspan><tspan fill="#a5b4fc">tetsuyakaito</tspan></text>
+<path d="M350 132H841" stroke="#354359" stroke-dasharray="3 4"/>
+<text x="350" y="160"><tspan fill="#7dd3fc">OS       </tspan><tspan x="495">Arch Linux</tspan></text>
+<text x="350" y="188"><tspan fill="#7dd3fc">Focus    </tspan><tspan x="495">AI / ML · intelligent systems</tspan></text>
+<text x="350" y="216"><tspan fill="#7dd3fc">Languages</tspan><tspan x="495">Python · TypeScript · C</tspan></text>
+<text x="350" y="244"><tspan fill="#7dd3fc">Stack    </tspan><tspan x="495">React · FastAPI · Docker</tspan></text>
+<text x="350" y="272"><tspan fill="#7dd3fc">Exploring</tspan><tspan x="495">Open-weight AI · quantum ML</tspan></text>
+<text x="350" y="300"><tspan fill="#7dd3fc">Mode     </tspan><tspan x="495">Learn. Build. Iterate.</tspan></text>
+</g>
+<g transform="translate(350 323)"><rect width="22" height="18" rx="2" fill="#344155"/><rect x="28" width="22" height="18" rx="2" fill="#fc6475"/><rect x="56" width="22" height="18" rx="2" fill="#8bcf9c"/><rect x="84" width="22" height="18" rx="2" fill="#e8b76a"/><rect x="112" width="22" height="18" rx="2" fill="#1793d1"/><rect x="140" width="22" height="18" rx="2" fill="#a5b4fc"/><rect x="168" width="22" height="18" rx="2" fill="#7dd3fc"/><rect x="196" width="22" height="18" rx="2" fill="#d5deed"/></g>
+<path d="M28 376H892" stroke="#273345"/>
+<g font-family="monospace" font-size="13"><text x="28" y="400" fill="#8bcf9c">❯ <tspan fill="#d5deed">echo "keep building"</tspan></text><rect x="231" y="388" width="8" height="14" fill="#7dd3fc"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.49;0.5;0.99;1" dur="1.6s" repeatCount="indefinite"/></rect><text x="892" y="400" text-anchor="end" fill="#9baac1">~/profile · UTF-8</text></g>
+</svg>
