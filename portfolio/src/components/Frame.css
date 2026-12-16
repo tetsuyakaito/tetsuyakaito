@@ -1,0 +1,202 @@
+.frame-skip {
+  position: fixed;
+  z-index: 100;
+  inset: .75rem auto auto .75rem;
+  padding: .7rem 1rem;
+  background: var(--ink);
+  color: var(--bg);
+  transform: translateY(-160%);
+}
+
+.frame-skip:focus { transform: none }
+
+.frame-header {
+  position: relative;
+  z-index: 5;
+  border-bottom: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.frame-bar,
+.frame-brand,
+.frame-links,
+.frame-terminal {
+  display: flex;
+  align-items: center;
+}
+
+.frame-bar {
+  min-height: 81px;
+  gap: clamp(1.5rem, 3.3vw, 3rem);
+  color: var(--ink);
+}
+
+.frame-brand {
+  margin-right: auto;
+  gap: .75rem;
+  font: 500 1.1rem/1.25 var(--mono);
+  letter-spacing: -.045em;
+  text-decoration: none;
+}
+
+.frame-mark { width: 2.55rem }
+.frame-brand, .frame-brand:hover { color: var(--ink) }
+
+.frame-links {
+  gap: clamp(1.25rem, 2.55vw, 2.5rem);
+  font: 500 .94rem/1.45 var(--sans);
+}
+
+.frame-links a {
+  color: var(--muted);
+  padding-block: .75rem;
+  text-decoration: none;
+}
+
+.frame-links a:is(:hover, :focus-visible) { color: var(--ink) }
+
+.frame-menu,
+.frame-terminal {
+  justify-content: center;
+  align-items: center;
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.frame-menu {
+  display: none;
+  width: 44px;
+  height: 44px;
+  border: 0;
+}
+
+.frame-terminal {
+  gap: .56rem;
+  min-height: 40px;
+  padding: .5rem .8rem;
+  border: 1px solid #47504b;
+  border-radius: .4rem;
+  font: 500 .84rem/1.4 var(--mono);
+}
+
+.frame-terminal svg { color: var(--sage) }
+.frame-terminal:is(:hover, :focus-visible) {
+  background: var(--panel);
+  border-color: var(--sage);
+}
+
+.frame-terminal kbd {
+  padding: 0 .32rem;
+  margin-left: .2rem;
+  border: 1px solid #454c48;
+  border-radius: .2rem;
+  font: 400 .76rem/1.45 var(--mono);
+  color: var(--muted);
+}
+
+.frame-split {
+  margin-top: clamp(1rem, 2vw, 1.55rem);
+  display: grid;
+  grid-template-columns: 38% minmax(0, 1fr);
+  gap: 5%;
+}
+
+.frame-split h2 {
+  margin: 0;
+  text-wrap: balance;
+}
+
+.frame-intro,
+.frame-studies {
+  margin: 0;
+  padding: .32rem 0 0;
+  list-style: none;
+}
+
+.frame-split p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.72;
+  text-wrap: pretty;
+}
+
+.frame-intro p {
+  font-size: clamp(1.06rem, 1.4vw, 1.22rem);
+  max-width: 64ch;
+}
+
+.frame-intro p:first-child { color: var(--ink) }
+.frame-intro p + p { margin-top: 1em }
+
+.frame-studies li {
+  display: grid;
+  grid-template-columns: 1.8rem minmax(0, 1fr);
+  gap: clamp(.4rem, 1.4vw, 1.2rem);
+}
+
+.frame-studies li + li {
+  padding-top: 1.55rem;
+  margin-top: 1.55rem;
+  border-top: 1px solid var(--line);
+}
+
+.frame-studies li > span {
+  color: var(--sage);
+  font: 400 .85rem/1.8 var(--mono);
+}
+
+.frame-studies h3 {
+  margin: 0 0 .35rem;
+  font: 500 clamp(1.15rem, 1.5vw, 1.3rem)/1.35 var(--sans);
+  letter-spacing: -.02em;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .frame-links a, .frame-terminal { transition: color .18s, background-color .18s, border-color .18s }
+}
+
+@media (width < 60rem) {
+  .frame-bar {
+    min-height: 71px;
+    gap: .8rem;
+  }
+  .frame-menu { display: flex }
+  .frame-links {
+    position: absolute;
+    inset: 100% 0 auto;
+    display: none;
+    border-block: 1px solid var(--line);
+    background: var(--bg);
+    padding: .65rem var(--gutter) 1.25rem;
+    font-size: 1.05rem;
+    max-height: calc(100dvh - 72px);
+    overflow-y: auto;
+  }
+  .frame-links[data-open="true"] { display: block }
+  .frame-links a { display: block }
+  .frame-links a + a { border-top: 1px solid var(--line) }
+  .frame-terminal kbd { display: none }
+}
+
+@media (width < 48rem) {
+  .frame-split {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.4rem;
+  }
+  .frame-studies, .frame-intro { padding-top: 0 }
+  .frame-brand { font-size: 1rem; gap: .55rem }
+  .frame-mark { width: 2.1rem }
+  .frame-bar { gap: .4rem }
+}
+
+@media (width < 24rem) {
+  .frame-terminal { width: 42px; padding-inline: 0 }
+  .frame-terminal span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+}

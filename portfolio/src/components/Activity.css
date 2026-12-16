@@ -1,0 +1,129 @@
+.activity-heading,
+.activity-filters,
+.activity-foot {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.activity-heading {
+  gap: 1.15rem 2rem;
+  justify-content: space-between;
+  margin: clamp(1rem, 2vw, 1.55rem) 0 1.15rem;
+}
+
+.activity-heading h2 { margin: 0 }
+
+.activity-filters {
+  gap: 0 clamp(1rem, 2.3vw, 2rem);
+}
+
+.activity-filters button,
+.activity-foot button {
+  font: 500 .91rem/1.4 var(--sans);
+  cursor: pointer;
+  padding: .72rem 0;
+  color: var(--muted);
+  background: none;
+  border: 0;
+}
+
+.activity-filters button:is(:hover, :focus-visible, [aria-pressed="true"]) {
+  color: var(--ink);
+}
+
+.activity-filters button[aria-pressed="true"] {
+  box-shadow: inset 0 -2px var(--red);
+}
+
+.activity-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+
+.activity-row {
+  display: grid;
+  grid-template-columns: 7.5rem minmax(0, 21%) minmax(0, 1fr);
+  align-items: baseline;
+  gap: .35rem clamp(1rem, 3vw, 2.8rem);
+  padding: 1.16rem 0;
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+  text-decoration: none;
+}
+
+.activity-list time,
+.activity-foot > span {
+  color: var(--muted);
+  font: 400 .81rem/1.5 var(--mono);
+}
+
+.activity-repo {
+  color: var(--sage);
+  font: 400 .88rem/1.5 var(--mono);
+  justify-self: start;
+  text-decoration: none;
+}
+
+.activity-source {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  line-height: 1.55;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.activity-source svg {
+  flex-shrink: 0;
+  align-self: center;
+  color: var(--muted);
+}
+
+.activity-repo:hover, .activity-source:hover span {
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+
+.activity-source:hover svg { color: var(--sage) }
+
+.activity-foot {
+  gap: .3rem 1.5rem;
+  margin-top: .72rem;
+  min-height: 2.75rem;
+}
+
+.activity-foot button {
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+  color: var(--sage);
+}
+
+.activity-foot button[aria-expanded="true"] svg { transform: rotate(180deg) }
+.activity-foot > span { margin-left: auto; font-size: .75rem }
+.activity-empty { color: var(--muted); padding-block: 1.3rem }
+.activity-empty a { color: var(--sage) }
+
+@media (width < 48rem) {
+  .activity-row {
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: .5rem 1rem;
+  }
+  .activity-source { grid-column: 1 / -1 }
+  .activity-filters {
+    width: 100%;
+    justify-content: space-between;
+    gap: .5rem;
+  }
+  .activity-filters button { font-size: clamp(.8rem, 3.45vw, .91rem) }
+}
+
+@media (width < 24rem) {
+  .activity-filters { justify-content: flex-start; gap: 0 1.5rem }
+  .activity-filters button { flex-basis: calc(50% - .75rem); text-align: left }
+  .activity-foot > span { margin-left: 0 }
+}

@@ -1,0 +1,177 @@
+.section-command {
+  display: inline-flex;
+  align-items: center;
+  gap: .7ch;
+  padding-inline-end: 1ch;
+  margin: 0;
+  font: 500 clamp(.84rem, .75rem + .25vw, .97rem)/1.6 var(--mono);
+  white-space: pre;
+  color: var(--sage);
+}
+
+.section-command__type {
+  position: relative;
+  color: var(--ink);
+}
+
+.section-command__type > span { display: block }
+
+.section-command__type::after {
+  content: '';
+  position: absolute;
+  top: .25em;
+  left: 100%;
+  width: .38ch;
+  height: 1.1em;
+  margin-left: .22ch;
+  background: var(--sage);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .section-command__type > span {
+    animation: command-type var(--duration) steps(var(--letters)) both;
+  }
+
+  .section-command__type::after {
+    animation: command-cursor var(--duration) steps(var(--letters)) both;
+  }
+
+  .section-command[data-started="false"] .section-command__type > span,
+  .section-command[data-started="false"] .section-command__type::after {
+    animation-play-state: paused;
+  }
+
+  @keyframes command-type {
+    from { clip-path: inset(0 100% 0 0) }
+    to { clip-path: inset(0) }
+  }
+
+  @keyframes command-cursor {
+    from { left: 0 }
+    to { left: 100% }
+  }
+
+  .portfolio-terminal[open] { animation: terminal-open .16s ease-out }
+  @keyframes terminal-open {
+    from { opacity: .8; transform: translateY(5px) }
+  }
+}
+
+.portfolio-terminal {
+  box-sizing: border-box;
+  inset: 0;
+  margin: auto;
+  padding: 0;
+  width: min(38rem, 100vw - 2rem);
+  max-width: none;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--ink);
+  font: 400 .875rem/1.65 var(--mono);
+  box-shadow: 0 1.5rem 5rem #0006;
+}
+
+.portfolio-terminal::backdrop { background: rgb(6 9 8 / 75%) }
+html:has(.portfolio-terminal[open]) { overflow: hidden }
+
+.terminal-panel {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto auto;
+  height: min(25rem, 85dvh);
+}
+
+.portfolio-terminal button {
+  cursor: pointer;
+  font: inherit;
+  color: inherit;
+  padding: 0;
+  background: transparent;
+  border: 0;
+}
+
+.terminal-bar,
+.portfolio-terminal form,
+.terminal-bar button,
+.portfolio-terminal form button {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+}
+
+.terminal-bar,
+.portfolio-terminal form {
+  min-height: 3.2rem;
+  padding-inline: 1.25rem .5rem;
+}
+
+.terminal-bar { border-bottom: 1px solid var(--line) }
+.terminal-bar > svg, .terminal-entry span, .portfolio-terminal form > span { color: var(--sage) }
+.terminal-bar button, .portfolio-terminal form button {
+  margin-left: auto;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  justify-content: center;
+  color: var(--muted);
+}
+.terminal-bar button { padding-inline: .75rem }
+.terminal-bar kbd { font: inherit; font-size: .75rem }
+
+.terminal-log {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-color: var(--line) transparent;
+  scrollbar-width: thin;
+  padding: 1.2rem 1.25rem;
+  background: var(--bg);
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.terminal-log p { margin: 0 }
+.terminal-log p + p { margin-top: .36rem }
+.terminal-entry + .terminal-entry { margin-top: 1.1rem }
+.terminal-entry > p:first-child, .terminal-entry strong { color: var(--ink) }
+.terminal-entry > p:first-child { margin-bottom: .35rem }
+.terminal-options { display: flex; flex-wrap: wrap; gap: .4rem 1.1rem }
+.terminal-log a, .terminal-log button {
+  color: var(--sage);
+  text-decoration: underline;
+  text-underline-offset: .24em;
+  text-decoration-color: color-mix(in srgb, var(--sage) 52%, transparent);
+}
+
+.portfolio-terminal :is(button, a):hover { color: var(--ink); text-decoration-color: currentColor }
+.portfolio-terminal :is(button, a):focus-visible { outline: 2px solid var(--sage); outline-offset: 2px }
+.terminal-log:focus-visible { outline: 1px solid var(--sage); outline-offset: -2px }
+.portfolio-terminal form { border-top: 1px solid var(--line) }
+.portfolio-terminal form:focus-within { border-color: var(--sage) }
+.portfolio-terminal input {
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+  font: inherit;
+  font-size: 1rem;
+  color: var(--ink);
+  caret-color: var(--sage);
+  outline: none;
+  border: 0;
+  background: transparent;
+}
+
+#terminal-tips {
+  color: var(--muted);
+  font-size: .75rem;
+  padding: 0 1.25rem .9rem;
+}
+
+@media (max-width: 36rem) {
+  .portfolio-terminal { margin-block: max(1rem, 5dvh) auto }
+  .terminal-panel { height: min(24rem, 52dvh) }
+  .terminal-log, .terminal-bar, .portfolio-terminal form, #terminal-tips { padding-inline-start: 1rem }
+  .terminal-options { row-gap: .75rem }
+}
+
+@media (max-height: 25rem) {
+  .terminal-panel { height: 85dvh }
+  #terminal-tips { display: none }
+}

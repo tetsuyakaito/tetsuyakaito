@@ -1,0 +1,13 @@
+:root {
+  --bg: #101212;
+  --panel: #181c1b;
+  --ink: #f3f0e8;
+  --muted: #abb4b0;
+  --sage: #adcaad;
+  --red: #e4664c;
+  --line: #303634;
+  --serif: 'Source Serif 4 Variable', Georgia, serif;
+  --sans: 'DM Sans Variable', Arial, sans-serif;
+  --mono: 'IBM Plex Mono', Consolas, monospace;
+  --gutter: clamp(1.3rem, 6vw, 7rem);
+}

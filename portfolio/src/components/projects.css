@@ -1,0 +1,106 @@
+.work-heading { margin-block: 1.35rem clamp(1.7rem, 3vw, 3rem) }
+.work-heading .quiet { color: var(--sage); font: .9rem var(--mono) }
+.work {
+  border-top: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: .95fr 1.05fr;
+  align-items: center;
+  gap: 8%;
+  padding-block: clamp(2.6rem, 4.6vw, 4.6rem);
+}
+.work-copy, .work-sample { min-width: 0 }
+.work-meta, .tags, .work-sample figcaption, .compare-labels { font: 400 .8rem/1.55 var(--mono) }
+.work-meta { display: flex; gap: .8rem; color: var(--sage) }
+.work-meta span:nth-child(2) { color: #707972 }
+.work h3 {
+  font: 400 clamp(2rem, 3.2vw, 3rem)/1.13 var(--serif);
+  letter-spacing: -.035em;
+  margin: 1.1rem 0;
+}
+.work-copy p { line-height: 1.7; font-size: 1.05rem; color: var(--muted); max-width: 54ch }
+.tags { margin-block: 1.4rem 1.2rem; color: #c6d0c8; row-gap: .35rem }
+.tags li:not(:last-child)::after { content: '·'; color: #808a83; margin-inline: .7rem }
+.work-links { font-size: .95rem; font-weight: 550 }
+.work-links svg { color: var(--sage) }
+.work-sample figcaption { text-align: right; font-size: .7rem; color: #9ba49e; margin-top: .7rem }
+.project-image, .compare, .benchmark {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.8;
+  overflow: hidden;
+  border: 1px solid #353b38;
+  border-radius: 5px;
+  background: var(--panel);
+}
+.project-image img { width: 100%; height: 100%; object-fit: cover; object-position: top center }
+.compare { background: #0d1319 }
+.samples, .pixels, .compare input { position: absolute; inset: 0 }
+.compare img {
+  position: absolute;
+  width: 222.2222%;
+  max-width: none;
+  height: 156.6667%;
+  top: -35.8333%;
+  left: -5.5556%;
+}
+.compare .characters { left: -116.6667% }
+.compare input { width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize }
+.compare:focus-within { outline: 2px solid var(--sage); outline-offset: 5px }
+.compare-labels {
+  position: absolute;
+  inset: 12px 14px auto;
+  display: flex;
+  justify-content: space-between;
+  font-size: .72rem;
+  letter-spacing: .05em;
+  pointer-events: none;
+  text-transform: uppercase;
+}
+.compare-labels span { background: #0e1316e8; padding: .2em .55em }
+.compare-handle { position: absolute; top: 0; bottom: 0; width: 1px; background: #f3f0e8b8 }
+.compare-handle svg {
+  position: absolute;
+  top: 50%;
+  padding: 7px;
+  width: 34px;
+  height: 34px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  color: var(--bg);
+  background: var(--ink);
+}
+.benchmark {
+  container-type: inline-size;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  font-family: var(--mono);
+  color: var(--sage);
+  background-image: radial-gradient(#78867c26 .8px, transparent .8px);
+  background-size: 14px 14px;
+}
+.benchmark svg { width: 40% }
+.benchmark p { text-transform: uppercase; letter-spacing: .05em; font-size: clamp(.56rem,2.35cqi,1rem) }
+.benchmark dl { margin: 2.5cqi 0; font-size: 2.85cqi; color: var(--ink) }
+.benchmark dl div { display: flex; gap: 4cqi; justify-content: space-between; padding-block: 1.3cqi; border-bottom: 1px solid #363e39 }
+.benchmark dd { color: var(--sage) }
+.extra-work { border-top: 1px solid var(--line) }
+.extra-work summary { list-style: none; display: flex; gap: 1.5rem; align-items: center; padding-block: 1.35rem; font-size: 1.16rem }
+.extra-work summary::-webkit-details-marker { display: none }
+.extra-work summary svg { margin-left: auto; color: var(--sage) }
+.extra-work[open] svg.lucide-plus { transform: rotate(45deg) }
+.extra-work summary:hover { color: var(--sage) }
+.extra-work .work { border: none; padding-top: .8rem }
+.extra-work .work h3 { display: none }
+.extra-work .work-meta { margin-bottom: 1rem }
+.extra-work .work-meta span { display: none }
+.extra-work .project-image { aspect-ratio: auto }
+@media (max-width: 53rem) {
+  .work { grid-template-columns: 1fr; gap: 1.2rem }
+  .work-copy p { max-width: 64ch }
+  .work-heading { align-items: start }
+  .tags { margin-block: 1rem .5rem }
+  .work-heading .quiet { font-size: .8rem }
+  .work-meta, .tags { font-size: .76rem }
+}
