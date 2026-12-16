@@ -28,17 +28,20 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .section-command__type > span {
+  .section-command[data-started="true"] .section-command__type > span {
     animation: command-type var(--duration) steps(var(--letters)) both;
   }
 
-  .section-command__type::after {
+  .section-command[data-started="true"] .section-command__type::after {
     animation: command-cursor var(--duration) steps(var(--letters)) both;
   }
 
-  .section-command[data-started="false"] .section-command__type > span,
+  .section-command[data-started="false"] .section-command__type > span {
+    clip-path: inset(0 100% 0 0);
+  }
+
   .section-command[data-started="false"] .section-command__type::after {
-    animation-play-state: paused;
+    left: 0;
   }
 
   @keyframes command-type {

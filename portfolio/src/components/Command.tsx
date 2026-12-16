@@ -1,14 +1,35 @@
-import { useRef, type CSSProperties, type ReactNode } from 'react'
+import { useEffect, useRef, type CSSProperties, type ReactNode } from 'react'
 import { motion, useInView, useReducedMotion } from 'motion/react'
 import './console.css'
 
 export function Command({ text }: { text: string }) {
   const prompt = useRef<HTMLParagraphElement>(null)
-  const visible = useInView(prompt, { once: true })
+  const visible = useInView(prompt)
   const rhythm = {
     '--letters': Math.max(1, text.length),
-    '--duration': Math.min(500, 300 + text.length * 11) + 'ms',
+    '--duration': Math.max(1200, text.length * 155) + 'ms',
   } as CSSProperties
+
+  useEffect(() => {
+    const el = prompt.current
+    if (!visible || !el) return
+
+    // A new scroll gesture can replay a command that never left the screen.
+    // Let typing finish even if the wheel or trackpad keeps sending events.
+    let lastScroll = performance.now()
+    const onScroll = () => {
+      const now = performance.now()
+      const newGesture = now - lastScroll > 300
+      lastScroll = now
+      if (!newGesture) return
+      const animations = el.getAnimations({ subtree: true })
+      if (animations.every(animation => animation.playState === 'finished')) {
+        animations.forEach(animation => animation.play())
+      }
+    }
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [visible])
 
   // Keep the entire string in the accessibility tree and reserve its final width.
   return (
