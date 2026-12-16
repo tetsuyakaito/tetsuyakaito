@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="title desc">
+<title id="title">Aditya Nigam — learner</title><desc id="desc">Japanese ink landscape inspired banner with a vermilion sun and layered mountain silhouettes.</desc>
+<defs>
+<linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8f5ed"/><stop offset="1" stop-color="#e8e3d8"/></linearGradient>
+<linearGradient id="ink" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#333a3a"/><stop offset="1" stop-color="#333a3a" stop-opacity=".07"/></linearGradient>
+<linearGradient id="mist" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f5f1e7" stop-opacity="0"/><stop offset=".85" stop-color="#f5f1e7" stop-opacity=".98"/></linearGradient>
+<pattern id="grain" width="17" height="19" patternUnits="userSpaceOnUse"><path d="M2 4l2 1m8 9l1 2M6 17h2M15 3h1" stroke="#796f5d" stroke-width=".5" opacity=".12"/></pattern>
+<clipPath id="clip"><rect x="1" y="1" width="998" height="338" rx="8"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1000" height="340" fill="url(#paper)"/><rect width="1000" height="340" fill="url(#grain)"/>
+<circle cx="798" cy="109" r="57" fill="#b64536"/>
+<circle cx="798" cy="109" r="56" fill="url(#grain)"/>
+<path d="M448 260L514 227 555 237 607 201 646 218 692 169 727 184 780 127 804 143 829 171 857 160 907 209 953 188 1000 208V340H448Z" fill="#969c96" opacity=".67"/>
+<path d="M428 315L507 274 553 288 595 251 622 263 685 205 709 219 754 177 789 207 826 235 857 211 889 241 921 218 951 247 1000 232V340H428Z" fill="url(#ink)" opacity=".72"/>
+<path d="M572 340L625 311 647 316 696 280 714 288 736 269 766 299 805 273 837 295 874 260 901 280 932 245 951 263 1000 237V340Z" fill="#343b3b" opacity=".8"/>
+<path d="M480 292Q622 281 735 299T1000 298M578 318Q724 302 1000 321" stroke="#f5f1e7" stroke-width="2" fill="none" opacity=".68"/>
+<rect x="440" y="258" width="560" height="82" fill="url(#mist)" opacity=".65"/>
+<g fill="none" stroke="#353b3a" stroke-width="1.1" opacity=".65"><path d="M859 87q7-6 14 0q7-6 14 0"/><path d="M891 103q5-4 10 0q5-4 10 0"/></g>
+<rect x="46" y="43" width="4" height="14" fill="#b64536"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#303634">
+<text x="62" y="55" font-size="12" letter-spacing="3">TETSUYAKAITO / LEARNER</text>
+<text x="44" y="132" font-family="Georgia, 'Times New Roman', serif" font-size="55" letter-spacing="-1.8">Aditya Nigam</text>
+<text x="46" y="174" font-size="20" fill="#4c514c">Learning through curiosity.</text>
+<path d="M46 198H380" stroke="#bcb7ac" stroke-width="1"/>
+<text x="46" y="225" font-size="14" fill="#535b56">Artificial intelligence · Quantum ML · Linux</text>
+<text x="46" y="278" font-size="12" letter-spacing="2" fill="#8e4035">OBSERVE / EXPERIMENT / LEARN</text>
+</g>
+<rect x="938" y="30" width="30" height="30" rx="2" fill="none" stroke="#b64536" stroke-width="1.4"/>
+<path d="M944 40h18m-9-5v18m-7-6h14" stroke="#b64536" stroke-width="1.5" fill="none" opacity=".9"/>
+</g><rect x="1" y="1" width="998" height="338" rx="8" fill="none" stroke="#c5bfb3"/>
+</svg>
